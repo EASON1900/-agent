@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Claude
+.claude/
+
+# Database (local)
+chroma_db/
+
+# Logs
+logs/
+
+# Data files (may contain external/sensitive data)
+data/
+md5.text
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

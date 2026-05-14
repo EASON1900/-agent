@@ -1,0 +1,13 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+
+RUN pip install --no-cache-dir -i https://mirrors.aliyun.com/pypi/simple/ \
+    langchain langchain-community langchain-chroma langchain-text-splitters \
+    langgraph dashscope fastapi uvicorn sse-starlette pyyaml pydantic requests
+
+COPY . .
+
+EXPOSE 8000
+
+CMD ["python", "app.py"]
